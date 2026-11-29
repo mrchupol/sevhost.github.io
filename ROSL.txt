@@ -110,68 +110,11 @@
         'date': Expired Ros Dec 28, 2026,
       };
 }
-//======================================================
-2689514650
-{
-        'name':Zery Rotolez Client,
-        'date': Expired Ros Nov 28, 2026,
-      };
-}
-//========================================================
-1582044276
-{
-        'name':Zery Rotolez Client,
-        'date': Expired Ros Nov 28,
-      };
-}
 //========================================================
 749522566
 {
         'name':Kenth Zuriel Presbitero,
         'date': Expired Ros Dec 18, 2026,
-      };
-}
-//========================================
-3304510255
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 27, 2026,
-      };
-}
-//========================================
-100771054
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 27, 2026,
-      };
-}
-//========================================
-371455265
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 27, 2026,
-      };
-}
-
-//========================================
-3127743717
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 27, 2026,
-      };
-}
-//========================================
-1773858348
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 24, 2026,
-      };
-}
-//========================================
-1178757681
-{
-        'name':Zery Rotolez Client,
-        'date': Expired ROS Nov 27, 2026,
       };
 }
 //========================================
@@ -250,20 +193,6 @@
         'name':Mark Joseph F. Campoy,
         'date': Expired ROS NOV 28, 2026,
       };
-}
-//========================================
-136076938
-{
-        'name':Kim Harold,
-        'date': Expired ROS NOV 27, 2026,
-      };
-}
-//========================================
-1179780596
-{
-          'name':Ne Tai,
-        'date': Expired  ROS  Nov 26, 2026,
-      }; 
 }
 //======================================
 1613516278
