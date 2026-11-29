@@ -74,7 +74,7 @@
 749522566
 {
         'name':Kenth Zuriel Presbitero,
-        'date': Expired Crossfire Nov 27, 2026,
+        'date': Expired Crossfire Dec 9, 2026,
       };
 }
 //========================================================
