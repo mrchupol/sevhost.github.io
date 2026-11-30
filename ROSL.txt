@@ -184,7 +184,7 @@
 34900615
 {
         'name': Klintos,
-        'date': ROS Expired in DEC 1, 2026,
+        'date': ROS Expired in Jan 1, 2027,
       };
 }
 //========================================
