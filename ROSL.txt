@@ -202,27 +202,6 @@
       };
 }
 //========================================
-1583266696
-{
-        'name':Mark Joseph F. Campoy,
-        'date': Expired ROS NOV 28, 2026,
-      };
-}
-//======================================
-1613516278
-{
-       'name':Client Joy Morato Saligumba,
-        'date': Expired  ROS  Nov 30, 2026,
-      };
-}
-//======================================
-135747521
-{
-       'name':Client Joy Morato Saligumba,
-        'date': Expired  ROS  Nov 30, 2026,
-      };
-}
-//========================================
 3700504893
 {
         'name':Zery Rotolez,
