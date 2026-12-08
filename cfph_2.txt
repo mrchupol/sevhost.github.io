@@ -2,7 +2,7 @@
 1178757681
 {
         'name':Zery Rotolez Client,
-        'date': Expired Crossfire Dec 17, 2026,
+        'date': Expired Crossfire Dec 16, 2026,
       };
 }
 //============================================
