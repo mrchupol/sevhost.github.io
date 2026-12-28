@@ -19,27 +19,6 @@
       };
 }
 //======================================
-2961802701
-{
-       'name'Karl Joseph,
-       'date': Expired ROS Dec 26, 2026,
-      };
-}
-//======================================
-2149721931
-{
-       'name':Zery Rotolez Client,
-       'date': Expired Crossfire Dec 27, 2026,
-      };
-}
-//======================================
- 514103471
-{
-       'name':Zery Rotolez Client,
-       'date': Expired Crossfire Dec 20, 2026,
-      };
-}
-//======================================
 618693963
 {
        'name':ichiruyu,
